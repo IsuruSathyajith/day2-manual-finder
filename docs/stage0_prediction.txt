@@ -1,0 +1,1 @@
+Stage 0 prediction (recorded 2026-11-21T06:20:44Z, before any metric): tables will retrieve worst: Enginuity table search text is dominated by part-number rows, and no ruled tables were detected in the ViDoRe checklists.

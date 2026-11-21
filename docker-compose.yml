@@ -1,0 +1,10 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.15.4
+    container_name: lab-qdrant
+    ports:
+      - "6333:6333"   # REST + dashboard at http://localhost:6333/dashboard
+      - "6334:6334"   # gRPC
+    volumes:
+      - ./rag/data/qdrant_storage:/qdrant/storage
+    restart: unless-stopped

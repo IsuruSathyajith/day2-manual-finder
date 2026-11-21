@@ -1,0 +1,752 @@
+[
+  {
+    "figure": "figures/figure_01.png",
+    "tables": [
+      "tables/table_01_1.png",
+      "tables/table_01_2.png"
+    ],
+    "tsv": [
+      "table_data/table_01_1.tsv",
+      "table_data/table_01_2.tsv"
+    ],
+    "question": "On the cylinder liner assembly shown, do the O-rings and sealing rings (items 28, 29, and 31) come included with the liner, or are those separate pieces I need to order individually?",
+    "answer": "These do not usually come pre-installed with the liner. They are typically separate parts that must be ordered individually and installed during assembly. Check the parts list to confirm the specific national stock numbers for each seal.",
+    "context": "The diagram shows the O-rings and sealing rings as separate items, and the parts table lists them individually. This indicates they are ordered separately. The diagram itself does not show whether they come pre-installed."
+  },
+  {
+    "figure": "figures/figure_01.png",
+    "tables": [
+      "tables/table_01_1.png",
+      "tables/table_01_2.png"
+    ],
+    "tsv": [
+      "table_data/table_01_1.tsv",
+      "table_data/table_01_2.tsv"
+    ],
+    "question": "That diagram shows multiple expansion plugs and pipe plugs around the block — do you sell a complete plug set for this engine block, or do I need to order each plug by its national stock number from the list?",
+    "answer": "Most suppliers do not sell a complete plug set for this engine block. You generally need to order each plug individually using the national stock numbers listed in the parts manual. Some kits exist for convenience, but verify compatibility before ordering.",
+    "context": "The diagram identifies each expansion plug and pipe plug as its own item, and the parts table provides a separate national stock number for each one. This supports the conclusion that they must be ordered individually rather than as a complete plug set."
+  },
+  {
+    "figure": "figures/figure_01.png",
+    "tables": [
+      "tables/table_01_1.png",
+      "tables/table_01_2.png"
+    ],
+    "tsv": [
+      "table_data/table_01_1.tsv",
+      "table_data/table_01_2.tsv"
+    ],
+    "question": "For the stabilizer and cap-brace pieces at the bottom of the block (items 36, 37, 38), do those come with the mounting hardware, or do I need to purchase the bolts and washers from the parts list as well?",
+    "answer": "These parts usually do not include mounting hardware. Bolts, washers, and other fasteners are typically listed separately in the parts list and should be ordered individually if you don’t already have them.",
+    "context": "The diagram displays the stabilizer and cap-brace components independently, while the parts table lists bolts, washers, and fasteners separately. This suggests that the mounting hardware is not included with the components."
+  },
+  {
+    "figure": "figures/figure_01.png",
+    "tables": [
+      "tables/table_01_1.png",
+      "tables/table_01_2.png"
+    ],
+    "tsv": [
+      "table_data/table_01_1.tsv",
+      "table_data/table_01_2.tsv"
+    ],
+    "question": "The repair parts list shows eight cylinder liners and sixteen liner seals-does one cylinder liner require two seals, and should I replace all of them if I’m doing a full liner job?",
+    "answer": "Yes — the sixteen liner seals for eight cylinder liners indicate that each liner uses two seals (top and bottom). For a full liner replacement, it is standard practice to replace all liners and all corresponding seals to ensure proper sealing and prevent leaks.",
+    "context": "The parts table lists eight cylinder liners and sixteen liner seals, showing a two-seal requirement per liner. The diagram also depicts seals in two positions on each liner, supporting this interpretation."
+  },
+  {
+    "figure": "figures/figure_01.png",
+    "tables": [
+      "tables/table_01_1.png",
+      "tables/table_01_2.png"
+    ],
+    "tsv": [
+      "table_data/table_01_1.tsv",
+      "table_data/table_01_2.tsv"
+    ],
+    "question": "On the parts list it shows multiple different gaskets-are those parts of a cylinder block gasket kit, or are they only available individually under the specific stock numbers?",
+    "answer": "Most military engine parts manuals list gaskets individually by national stock number. While some kits exist (like a cylinder block gasket kit), the parts list generally shows them individually, so you need to order each gasket under its specific stock number, unless a kit is specifically indicated.",
+    "context": "The diagram and parts table present each gasket as a separate line item with its own national stock number, indicating they are supplied individually rather than as part of a combined gasket kit."
+  },
+  {
+    "figure": "figures/figure_02.jpg",
+    "tables": [
+      "tables/table_02_1.png"
+    ],
+    "tsv": [
+      "table_data/table_02_1.tsv"
+    ],
+    "question": "What part number corresponds to the \"PLATE, CYLINDER BLK\"?",
+    "answer": "The part number for the \"PLATE, CYLINDER BLK\" is 2815-01-205-8758.",
+    "context": "This part is listed in the \"REPAIR PARTS LIST\" section under the \"PLATE, CYLINDER BLK\" description (Item 1, Group 0101)."
+  },
+  {
+    "figure": "figures/figure_02.jpg",
+    "tables": [
+      "tables/table_02_1.png"
+    ],
+    "tsv": [
+      "table_data/table_02_1.tsv"
+    ],
+    "question": "How many \"INSERT, SCREW\" are needed for the assembly?",
+    "answer": "A total of 10 INSERT, SCREW are required.",
+    "context": "The \"INSERT, SCREW\" part is listed as Item 2 in the parts list with a quantity of 10 (Group 0101, Item 2)."
+  },
+  {
+    "figure": "figures/figure_02.jpg",
+    "tables": [
+      "tables/table_02_1.png"
+    ],
+    "tsv": [
+      "table_data/table_02_1.tsv"
+    ],
+    "question": "Which part in the list is associated with the \"GASKET PART OF KIT PIN 23512685\"?",
+    "answer": "The \"GASKET PART OF KIT PIN 23512685\" is associated with part numbers 5330-01-054-2399, 5330-00-847-4967, and 5305-01-084-1766.",
+    "context": "These part numbers correspond to three items (Items 11, 12, and 13) in the parts list, all referencing the \"GASKET PART OF KIT PIN 23512685\"."
+  },
+  {
+    "figure": "figures/figure_02.jpg",
+    "tables": [
+      "tables/table_02_1.png"
+    ],
+    "tsv": [
+      "table_data/table_02_1.tsv"
+    ],
+    "question": "What is the description and quantity of part number 96906?",
+    "answer": "The part number 96906 corresponds to the \"WASHER, LOCK 1/2\", and the required quantity is 2.",
+    "context": "This part is listed as Item 7 in the parts list with a quantity of 2 (Group 0101, Item 7)."
+  },
+  {
+    "figure": "figures/figure_02.jpg",
+    "tables": [
+      "tables/table_02_1.png"
+    ],
+    "tsv": [
+      "table_data/table_02_1.tsv"
+    ],
+    "question": "What type of screw is identified as \"SCREW, CAP, HEX\"?",
+    "answer": "The \"SCREW, CAP, HEX\" is a 5/8-11 x 1 hexagonal screw.",
+    "context": "This screw is listed as Item 13 in the parts list (Group 0101, Item 13), and it is identified as a \"SCREW, CAP, HEX\" with specific dimensions (5/8-11 x 1). Figure 01 of 10  —  Engine Figure 6. Cylinder Head"
+  },
+  {
+    "figure": "figures/figure_03.png",
+    "tables": [
+      "tables/table_03_1.png"
+    ],
+    "tsv": [
+      "table_data/table_03_1.tsv"
+    ],
+    "question": "Does the cylinder head assembly come preloaded with valves and springs, or are those components installed separately?",
+    "answer": "Cylinder heads are often sold as either bare or loaded assemblies. In many military parts listings, valves, springs, and retainers are shown as separate components, meaning they may need to be installed individually unless a complete assembly is specified.",
+    "context": "The diagram separates valves, springs, and retainers into individual items with their own part numbers, indicating they are not always included with the base cylinder head."
+  },
+  {
+    "figure": "figures/figure_03.png",
+    "tables": [
+      "tables/table_03_1.png"
+    ],
+    "tsv": [
+      "table_data/table_03_1.tsv"
+    ],
+    "question": "If I’m replacing the cylinder head gasket, do I need to replace the head bolts as well?",
+    "answer": "Yes, it is recommended to replace cylinder head bolts when servicing the head gasket, especially if torque-to-yield bolts are used. Reusing them can lead to improper clamping force and potential failure.",
+    "context": "Head bolts are typically listed separately in the parts table, reinforcing that they are service items and not included with gasket replacements."
+  },
+  {
+    "figure": "figures/figure_03.png",
+    "tables": [
+      "tables/table_03_1.png"
+    ],
+    "tsv": [
+      "table_data/table_03_1.tsv"
+    ],
+    "question": "Are valve guides and valve seats serviceable separately, or do they require replacing the entire cylinder head?",
+    "answer": "Valve guides and seats are often serviceable individually, but replacement depends on wear and machining capability. In some cases, replacing the entire cylinder head is more practical.",
+    "context": "The diagram shows guides and seats as distinct components, suggesting they can be serviced separately under certain conditions."
+  },
+  {
+    "figure": "figures/figure_03.png",
+    "tables": [
+      "tables/table_03_1.png"
+    ],
+    "tsv": [
+      "table_data/table_03_1.tsv"
+    ],
+    "question": "Do the rocker arms and shaft come as a complete assembly, or do I need to order each part individually?",
+    "answer": "Rocker arms may be available as a complete shaft assembly or as individual components. The parts list typically breaks them down individually, so verify whether a complete assembly is offered.",
+    "context": "The exploded diagram identifies each rocker arm and shaft component separately, indicating individual serviceability."
+  },
+  {
+    "figure": "figures/figure_03.png",
+    "tables": [
+      "tables/table_03_1.png"
+    ],
+    "tsv": [
+      "table_data/table_03_1.tsv"
+    ],
+    "question": "Should all valve seals be replaced during a cylinder head service?",
+    "answer": "Yes, valve seals should always be replaced during cylinder head service to prevent oil consumption and ensure proper sealing.",
+    "context": "Valve seals are listed as individual consumable components in the parts table, reinforcing that they are standard replacement items. Figure 02 of 10  —  Lubrication Figure 17. Oil Filter Assembly and Sampling Valve"
+  },
+  {
+    "figure": "figures/figure_04.png",
+    "tables": [
+      "tables/table_04_1.png"
+    ],
+    "tsv": [
+      "table_data/table_04_1.tsv"
+    ],
+    "question": "Does the oil filter assembly come as a complete unit, or are the filter element and housing serviced separately?",
+    "answer": "The oil filter assembly is typically serviced by replacing the filter element separately, while the housing is reused unless damaged. Some assemblies may be available as complete units, but standard maintenance involves replacing only the internal filter.",
+    "context": "The diagram shows the housing and filter element as separate components, with individual part numbers listed in the parts table."
+  },
+  {
+    "figure": "figures/figure_04.png",
+    "tables": [
+      "tables/table_04_1.png"
+    ],
+    "tsv": [
+      "table_data/table_04_1.tsv"
+    ],
+    "question": "Is the sampling valve included with the oil filter assembly, or is it a separate component?",
+    "answer": "The sampling valve is usually a separate component and not included with the oil filter assembly. It must be ordered individually if replacement is required.",
+    "context": "The diagram identifies the sampling valve as a distinct item with its own listing, indicating it is not integrated into the filter assembly."
+  },
+  {
+    "figure": "figures/figure_04.png",
+    "tables": [
+      "tables/table_04_1.png"
+    ],
+    "tsv": [
+      "table_data/table_04_1.tsv"
+    ],
+    "question": "Do the seals and O-rings in the oil filter assembly need to be replaced during routine service?",
+    "answer": "Yes, seals and O-rings should be replaced during routine oil filter service to ensure proper sealing and prevent leaks.",
+    "context": "The parts list includes O-rings and seals as individual service items, indicating they are intended for replacement during maintenance."
+  },
+  {
+    "figure": "figures/figure_04.png",
+    "tables": [
+      "tables/table_04_1.png"
+    ],
+    "tsv": [
+      "table_data/table_04_1.tsv"
+    ],
+    "question": "Can the oil filter housing be reused after multiple services?",
+    "answer": "Yes, the housing is designed to be reused as long as it is not cracked, warped, or damaged. Only internal components typically require replacement.",
+    "context": "The housing is listed as a durable component, while consumable parts such as filters and seals are listed separately."
+  },
+  {
+    "figure": "figures/figure_04.png",
+    "tables": [
+      "tables/table_04_1.png"
+    ],
+    "tsv": [
+      "table_data/table_04_1.tsv"
+    ],
+    "question": "Is the sampling valve required for normal engine operation?",
+    "answer": "No, the sampling valve is not required for normal operation. It is used for maintenance purposes, such as collecting oil samples for analysis.",
+    "context": "The sampling valve is shown as an auxiliary component, separate from the main oil flow path. Figure 03 of 10  —  Fuel System Figure 27. Fuel Injector"
+  },
+  {
+    "figure": "figures/figure_05.png",
+    "tables": [
+      "tables/table_05_1.png"
+    ],
+    "tsv": [
+      "table_data/table_05_1.tsv"
+    ],
+    "question": "Are fuel injectors sold as complete assemblies, or can individual internal components be serviced?",
+    "answer": "Fuel injectors are typically replaced as complete assemblies, although some internal components may be serviceable depending on the design and available parts.",
+    "context": "The diagram presents the injector as a complete unit, with limited breakdown of internal serviceable parts."
+  },
+  {
+    "figure": "figures/figure_05.png",
+    "tables": [
+      "tables/table_05_1.png"
+    ],
+    "tsv": [
+      "table_data/table_05_1.tsv"
+    ],
+    "question": "Do injectors require replacement as a full set, or can a single injector be replaced?",
+    "answer": "A single injector can be replaced; however, replacing injectors as a matched set is often recommended to maintain consistent performance.",
+    "context": "Each injector is listed individually in the parts table, indicating they can be serviced independently."
+  },
+  {
+    "figure": "figures/figure_05.png",
+    "tables": [
+      "tables/table_05_1.png"
+    ],
+    "tsv": [
+      "table_data/table_05_1.tsv"
+    ],
+    "question": "Are injector seals and washers included with the injector, or must they be ordered separately?",
+    "answer": "Injector seals and washers are typically separate service items and should be replaced during injector installation.",
+    "context": "The diagram lists seals and washers as separate components with individual part numbers."
+  },
+  {
+    "figure": "figures/figure_05.png",
+    "tables": [
+      "tables/table_05_1.png"
+    ],
+    "tsv": [
+      "table_data/table_05_1.tsv"
+    ],
+    "question": "What happens if injector seals are not replaced during installation?",
+    "answer": "Failure to replace injector seals can result in fuel leaks, compression loss, or improper injector seating, leading to performance issues.",
+    "context": "Seals are shown as critical components in the injector assembly, emphasizing their role in proper sealing."
+  },
+  {
+    "figure": "figures/figure_05.png",
+    "tables": [
+      "tables/table_05_1.png"
+    ],
+    "tsv": [
+      "table_data/table_05_1.tsv"
+    ],
+    "question": "Are injectors calibrated components that require matching to the engine?",
+    "answer": "Yes, injectors are calibrated components and must meet the engine’s specifications to ensure proper fuel delivery and performance.",
+    "context": "The injector is shown as a precision component within the fuel system, indicating its importance in engine operation. Figure 04 of 10  —  Air / Turbocharger Figure 34. Turbocharger Assembly"
+  },
+  {
+    "figure": "figures/figure_06.png",
+    "tables": [
+      "tables/table_06_1.png"
+    ],
+    "tsv": [
+      "table_data/table_06_1.tsv"
+    ],
+    "question": "Is the turbocharger supplied as a complete assembly or as individual serviceable components?",
+    "answer": "Turbochargers are typically supplied as complete assemblies, although some external components such as actuators may be serviced separately.",
+    "context": "The diagram presents the turbocharger as a primary assembly, with only select external components broken out."
+  },
+  {
+    "figure": "figures/figure_06.png",
+    "tables": [
+      "tables/table_06_1.png"
+    ],
+    "tsv": [
+      "table_data/table_06_1.tsv"
+    ],
+    "question": "Are gaskets and mounting hardware included with the turbocharger?",
+    "answer": "Gaskets and mounting hardware are usually not included and must be ordered separately unless specified as part of a kit.",
+    "context": "The parts list shows gaskets and hardware as separate items with individual part numbers."
+  },
+  {
+    "figure": "figures/figure_06.png",
+    "tables": [
+      "tables/table_06_1.png"
+    ],
+    "tsv": [
+      "table_data/table_06_1.tsv"
+    ],
+    "question": "Can the turbocharger be repaired, or does it require full replacement?",
+    "answer": "Turbochargers are generally replaced as complete units, although some rebuilding options exist depending on availability and condition.",
+    "context": "The diagram emphasizes the turbocharger as a single assembly rather than a fully serviceable unit."
+  },
+  {
+    "figure": "figures/figure_06.png",
+    "tables": [
+      "tables/table_06_1.png"
+    ],
+    "tsv": [
+      "table_data/table_06_1.tsv"
+    ],
+    "question": "Is the actuator included with the turbocharger assembly?",
+    "answer": "The actuator may or may not be included, depending on how the assembly is supplied. It is often listed separately and should be verified before ordering.",
+    "context": "The actuator is shown as a separate component in the diagram, indicating it may not be included with the turbocharger."
+  },
+  {
+    "figure": "figures/figure_06.png",
+    "tables": [
+      "tables/table_06_1.png"
+    ],
+    "tsv": [
+      "table_data/table_06_1.tsv"
+    ],
+    "question": "Do oil feed and return lines need to be replaced during turbocharger installation?",
+    "answer": "It is recommended to inspect and, if necessary, replace oil feed and return lines to ensure proper lubrication and prevent contamination of the new turbocharger.",
+    "context": "The diagram shows oil connections as critical supporting components for turbocharger operation. Figure 05 of 10  —  Cooling Figure 47. Water Pump Assembly"
+  },
+  {
+    "figure": "figures/figure_07.png",
+    "tables": [
+      "tables/table_07_1.png"
+    ],
+    "tsv": [
+      "table_data/table_07_1.tsv"
+    ],
+    "question": "Are there multiple sealing points associated with the water pump assembly that need to be addressed during installation?",
+    "answer": "Yes, the diagram indicates multiple sealing components, such as gaskets or O-rings, that must be properly installed to ensure a complete seal.",
+    "context": "The parts diagram lists sealing components separately from the water pump assembly, showing that multiple sealing points are involved in the installation."
+  },
+  {
+    "figure": "figures/figure_07.png",
+    "tables": [
+      "tables/table_07_1.png"
+    ],
+    "tsv": [
+      "table_data/table_07_1.tsv"
+    ],
+    "question": "Does the water pump include the gasket and seals, or do those need to be ordered separately?",
+    "answer": "Gaskets and seals are usually separate service items and should be ordered individually if they are not included in a kit.",
+    "context": "The parts list identifies sealing components separately, suggesting they are not automatically included with the pump."
+  },
+  {
+    "figure": "figures/figure_07.png",
+    "tables": [
+      "tables/table_07_1.png"
+    ],
+    "tsv": [
+      "table_data/table_07_1.tsv"
+    ],
+    "question": "If I’m replacing the water pump, should I go ahead and replace the seals and related components at the same time?",
+    "answer": "Yes, it is recommended to replace seals and related components during water pump service to prevent leaks.",
+    "context": "Seals are listed as individual service items in the parts table, indicating they are intended to be replaced during maintenance."
+  },
+  {
+    "figure": "figures/figure_07.png",
+    "tables": [
+      "tables/table_07_1.png"
+    ],
+    "tsv": [
+      "table_data/table_07_1.tsv"
+    ],
+    "question": "Are the mounting bolts included with the water pump, or do I need to order those separately?",
+    "answer": "Mounting bolts are typically not included with the water pump and should be ordered separately if needed.",
+    "context": "The diagram and parts list show hardware as separate items, indicating they are not included with the main assembly."
+  },
+  {
+    "figure": "figures/figure_07.png",
+    "tables": [
+      "tables/table_07_1.png"
+    ],
+    "tsv": [
+      "table_data/table_07_1.tsv"
+    ],
+    "question": "Is the water pump considered a service item that should be replaced during major maintenance?",
+    "answer": "Yes, the water pump is a wear component and is often replaced during major service to avoid future failure.",
+    "context": "The pump relies on internal seals and bearings, which wear over time and are not typically serviced individually. Figure 06 of 10  —  Electrical Figure 52. 12V Alternator Assembly"
+  },
+  {
+    "figure": "figures/figure_08.png",
+    "tables": [
+      "tables/table_08_1.png",
+      "tables/table_08_2.png"
+    ],
+    "tsv": [
+      "table_data/table_08_1.tsv",
+      "table_data/table_08_2.tsv"
+    ],
+    "question": "Does the alternator come as a complete unit, or can I service internal components separately?",
+    "answer": "The alternator is typically replaced as a complete unit rather than servicing internal components.",
+    "context": "The diagram presents the alternator as a single assembly with limited internal breakdown, indicating full replacement is standard."
+  },
+  {
+    "figure": "figures/figure_08.png",
+    "tables": [
+      "tables/table_08_1.png",
+      "tables/table_08_2.png"
+    ],
+    "tsv": [
+      "table_data/table_08_1.tsv",
+      "table_data/table_08_2.tsv"
+    ],
+    "question": "Are the mounting brackets and hardware included with the alternator?",
+    "answer": "Mounting hardware is usually listed separately and may need to be ordered individually.",
+    "context": "The parts list separates hardware from the alternator assembly, indicating it is not included."
+  },
+  {
+    "figure": "figures/figure_08.png",
+    "tables": [
+      "tables/table_08_1.png",
+      "tables/table_08_2.png"
+    ],
+    "tsv": [
+      "table_data/table_08_1.tsv",
+      "table_data/table_08_2.tsv"
+    ],
+    "question": "If I’m replacing the alternator, should I also check or replace the drive belt?",
+    "answer": "Yes, the drive belt should be inspected and replaced if worn when servicing the alternator.",
+    "context": "The alternator depends on the belt for operation, and related components are typically serviced together."
+  },
+  {
+    "figure": "figures/figure_08.png",
+    "tables": [
+      "tables/table_08_1.png",
+      "tables/table_08_2.png"
+    ],
+    "tsv": [
+      "table_data/table_08_1.tsv",
+      "table_data/table_08_2.tsv"
+    ],
+    "question": "Is the alternator pulley included, or is that a separate part?",
+    "answer": "The pulley may be included depending on the assembly, but it is often listed separately and should be verified before ordering.",
+    "context": "The diagram may show the pulley as a separate item, indicating it is not always included."
+  },
+  {
+    "figure": "figures/figure_08.png",
+    "tables": [
+      "tables/table_08_1.png",
+      "tables/table_08_2.png"
+    ],
+    "tsv": [
+      "table_data/table_08_1.tsv",
+      "table_data/table_08_2.tsv"
+    ],
+    "question": "What should I check before installing a replacement alternator?",
+    "answer": "You should verify mounting alignment, electrical connections, and belt condition before installation.",
+    "context": "Proper installation ensures correct charging system operation and prevents premature failure. Figure 07 of 10  —  Transmission Figure 96. Transmission Assembly"
+  },
+  {
+    "figure": "figures/figure_09.png",
+    "tables": [
+      "tables/table_09_1.png"
+    ],
+    "tsv": [
+      "table_data/table_09_1.tsv"
+    ],
+    "question": "Is the transmission meant to be repaired internally, or replaced as a complete unit?",
+    "answer": "The transmission can be repaired internally, but complete replacement is often used when damage is extensive.",
+    "context": "The diagram shows multiple internal components, indicating both repair and replacement options."
+  },
+  {
+    "figure": "figures/figure_09.png",
+    "tables": [
+      "tables/table_09_1.png"
+    ],
+    "tsv": [
+      "table_data/table_09_1.tsv"
+    ],
+    "question": "If I’m doing an internal repair, do I need to order components individually?",
+    "answer": "Yes, internal components such as clutches, gears, and seals are typically ordered individually.",
+    "context": "The parts list breaks down internal components with separate part numbers."
+  },
+  {
+    "figure": "figures/figure_09.png",
+    "tables": [
+      "tables/table_09_1.png"
+    ],
+    "tsv": [
+      "table_data/table_09_1.tsv"
+    ],
+    "question": "Does a transmission rebuild require replacing seals and gaskets?",
+    "answer": "Yes, seals and gaskets should always be replaced during a rebuild to ensure proper sealing.",
+    "context": "Sealing components are listed separately as service items in the parts table."
+  },
+  {
+    "figure": "figures/figure_09.png",
+    "tables": [
+      "tables/table_09_1.png"
+    ],
+    "tsv": [
+      "table_data/table_09_1.tsv"
+    ],
+    "question": "Are fluids included with the transmission assembly?",
+    "answer": "No, transmission fluid is typically not included and must be supplied separately.",
+    "context": "Fluids are not listed as part of the assembly in the parts diagram."
+  },
+  {
+    "figure": "figures/figure_09.png",
+    "tables": [
+      "tables/table_09_1.png"
+    ],
+    "tsv": [
+      "table_data/table_09_1.tsv"
+    ],
+    "question": "What should I inspect before deciding between repair and replacement?",
+    "answer": "You should inspect for internal damage, contamination, and overall wear.",
+    "context": "The diagram supports internal inspection by showing individual serviceable components. Figure 08 of 10  —  Transfer Case / Drivetrain Figure 113. Transfer Case Mounting"
+  },
+  {
+    "figure": "figures/figure_10.png",
+    "tables": [
+      "tables/table_10_1.png"
+    ],
+    "tsv": [
+      "table_data/table_10_1.tsv"
+    ],
+    "question": "Does the transfer case come with mounting brackets and hardware?",
+    "answer": "Mounting brackets and hardware are usually separate and may need to be ordered individually.",
+    "context": "The diagram lists mounting components separately from the transfer case."
+  },
+  {
+    "figure": "figures/figure_10.png",
+    "tables": [
+      "tables/table_10_1.png"
+    ],
+    "tsv": [
+      "table_data/table_10_1.tsv"
+    ],
+    "question": "If I’m replacing the transfer case, should I replace the mounts as well?",
+    "answer": "Yes, mounts should be inspected and replaced if worn to ensure proper support.",
+    "context": "Mounting components are shown as separate service items in the diagram."
+  },
+  {
+    "figure": "figures/figure_10.png",
+    "tables": [
+      "tables/table_10_1.png"
+    ],
+    "tsv": [
+      "table_data/table_10_1.tsv"
+    ],
+    "question": "Are mounting bolts included with the transfer case?",
+    "answer": "Mounting bolts are typically listed separately and may not be included.",
+    "context": "The parts list separates fasteners from the main assembly."
+  },
+  {
+    "figure": "figures/figure_10.png",
+    "tables": [
+      "tables/table_10_1.png"
+    ],
+    "tsv": [
+      "table_data/table_10_1.tsv"
+    ],
+    "question": "What can happen if the transfer case is not mounted properly?",
+    "answer": "Improper mounting can lead to vibration, misalignment, and drivetrain damage.",
+    "context": "Mounting components are critical for stability and alignment."
+  },
+  {
+    "figure": "figures/figure_10.png",
+    "tables": [
+      "tables/table_10_1.png"
+    ],
+    "tsv": [
+      "table_data/table_10_1.tsv"
+    ],
+    "question": "Should mounting hardware be reused during installation?",
+    "answer": "Hardware can be reused if in good condition, but replacement is recommended if worn or damaged.",
+    "context": "The parts list includes hardware as serviceable components. Figure 09 of 10  —  Brakes Figure 140. Brake Assemblies, No. 1 and No. 4 Axles"
+  },
+  {
+    "figure": "figures/figure_11.png",
+    "tables": [
+      "tables/table_11_1.png",
+      "tables/table_11_2.png"
+    ],
+    "tsv": [
+      "table_data/table_11_1.tsv",
+      "table_data/table_11_2.tsv"
+    ],
+    "question": "Are brake components replaced individually or as a complete set?",
+    "answer": "Brake components are often replaced as a set to maintain balanced braking performance.",
+    "context": "The diagram shows multiple identical components for each axle."
+  },
+  {
+    "figure": "figures/figure_11.png",
+    "tables": [
+      "tables/table_11_1.png",
+      "tables/table_11_2.png"
+    ],
+    "tsv": [
+      "table_data/table_11_1.tsv",
+      "table_data/table_11_2.tsv"
+    ],
+    "question": "Do brake assemblies include all springs and hardware?",
+    "answer": "Springs and hardware are usually listed separately and may need to be ordered individually.",
+    "context": "The parts list breaks out hardware as separate components."
+  },
+  {
+    "figure": "figures/figure_11.png",
+    "tables": [
+      "tables/table_11_1.png",
+      "tables/table_11_2.png"
+    ],
+    "tsv": [
+      "table_data/table_11_1.tsv",
+      "table_data/table_11_2.tsv"
+    ],
+    "question": "If I’m replacing brake shoes, should I replace the hardware as well?",
+    "answer": "Yes, replacing hardware is recommended to ensure proper operation and reliability.",
+    "context": "Hardware components are shown as individual service items."
+  },
+  {
+    "figure": "figures/figure_11.png",
+    "tables": [
+      "tables/table_11_1.png",
+      "tables/table_11_2.png"
+    ],
+    "tsv": [
+      "table_data/table_11_1.tsv",
+      "table_data/table_11_2.tsv"
+    ],
+    "question": "What indicates that brake components need replacement?",
+    "answer": "Brake components should be replaced when there is excessive wear, reduced braking performance, noise, or visible damage.",
+    "context": "Brake components are wear items and require regular inspection."
+  },
+  {
+    "figure": "figures/figure_11.png",
+    "tables": [
+      "tables/table_11_1.png",
+      "tables/table_11_2.png"
+    ],
+    "tsv": [
+      "table_data/table_11_1.tsv",
+      "table_data/table_11_2.tsv"
+    ],
+    "question": "Are brake assemblies side-specific or interchangeable?",
+    "answer": "Some components may be side-specific and should be verified before ordering.",
+    "context": "The diagram identifies assemblies by axle position. Figure 10 of 10  —  Steering Figure 172. Steering Reduction Gear Assembly/Installation"
+  },
+  {
+    "figure": "figures/figure_12.png",
+    "tables": [
+      "tables/table_12_1.png"
+    ],
+    "tsv": [
+      "table_data/table_12_1.tsv"
+    ],
+    "question": "Is the steering gear serviced as a complete assembly or by individual parts?",
+    "answer": "The steering gear is typically replaced as a complete assembly.",
+    "context": "The diagram presents it as a primary unit with limited internal breakdown."
+  },
+  {
+    "figure": "figures/figure_12.png",
+    "tables": [
+      "tables/table_12_1.png"
+    ],
+    "tsv": [
+      "table_data/table_12_1.tsv"
+    ],
+    "question": "Are mounting brackets and hardware included with the steering gear?",
+    "answer": "Mounting hardware is usually listed separately and may need to be ordered individually.",
+    "context": "The parts list separates hardware from the main assembly."
+  },
+  {
+    "figure": "figures/figure_12.png",
+    "tables": [
+      "tables/table_12_1.png"
+    ],
+    "tsv": [
+      "table_data/table_12_1.tsv"
+    ],
+    "question": "If I’m replacing the steering gear, should I inspect related components?",
+    "answer": "Yes, related components such as linkage and mounts should be inspected during service.",
+    "context": "Proper system function depends on multiple connected components."
+  },
+  {
+    "figure": "figures/figure_12.png",
+    "tables": [
+      "tables/table_12_1.png"
+    ],
+    "tsv": [
+      "table_data/table_12_1.tsv"
+    ],
+    "question": "What indicates a failing steering gear?",
+    "answer": "Excessive play, noise, or difficulty steering.",
+    "context": "These symptoms point to internal wear or damage."
+  },
+  {
+    "figure": "figures/figure_12.png",
+    "tables": [
+      "tables/table_12_1.png"
+    ],
+    "tsv": [
+      "table_data/table_12_1.tsv"
+    ],
+    "question": "Why is proper installation important for the steering gear?",
+    "answer": "Improper installation can lead to steering issues and safety concerns.",
+    "context": "The steering system is critical for vehicle control and requires precise installation."
+  }
+]

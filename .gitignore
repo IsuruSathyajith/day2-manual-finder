@@ -1,0 +1,15 @@
+# secrets
+.env
+!.env.example
+rag/.env
+# data, caches, artefacts, indexes
+rag/data/
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# web
+web/node_modules/
+web/.next/
+web/.env.local
